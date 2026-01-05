@@ -1,0 +1,61 @@
+.login-glass {
+  max-width: 380px;
+  margin: 6rem auto;
+  padding: 2rem;
+  border-radius: 20px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.login-glass h2 {
+  margin-bottom: 1.5rem;
+}
+
+.login-glass input {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+}
+
+.login-glass button {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 12px;
+  border: none;
+  font-weight: 700;
+  background: #f97316;
+  color: white;
+  cursor: pointer;
+}
+.login-error {
+  color: #e63946;
+  font-size: 0.9rem;
+  margin-top: 8px;
+  text-align: center;
+}
+.login-info {
+  background: rgba(255, 122, 24, 0.15);
+  color: #b45309;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
