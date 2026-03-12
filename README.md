@@ -1,18 +1,90 @@
-# React + Vite
+# 🍽️ RecipeX
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> *"Discover the world, one recipe at a time"*
 
-Currently, two official plugins are available:
+A modern recipe discovery web app built with React.js — explore thousands of meals from around the world, save your favorites, and cook something amazing today.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 **Live Demo:** [recipex.netlify.app](https://recipex.netlify.app)
 
-## React Compiler
+---
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## ✨ Features
 
-Note: This will impact Vite dev & build performances.
+- 🔍 **Smart Search** — Debounced API calls for smooth, instant results
+- 🔐 **Auth System** — Login/logout with LocalStorage persistence
+- ❤️ **Favorites** — Save & remove your favorite recipes anytime
+- 🛡️ **Protected Routes** — Only logged-in users can access favorites
+- 💀 **Skeleton Loaders** — Smooth loading experience
+- 🌍 **World Cuisine** — Thousands of recipes from TheMealDB API
+- 🎨 **Glassmorphism UI** — Modern frosted-glass design
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| React.js | UI with functional components & hooks |
+| React Router DOM | Page navigation & protected routes |
+| CSS (Glassmorphism) | Modern frosted-glass styling |
+| LocalStorage | User auth & favorites persistence |
+| TheMealDB API | Free public recipe database |
+
+---
+
+## 📁 Folder Structure
+
+```
+recipex/
+├── src/
+│   ├── components/       # Reusable UI components
+│   ├── pages/            # Home, Search, Favorites, Login
+│   ├── context/          # Auth & Favorites context
+│   └── App.jsx           # Routes setup
+├── public/
+└── package.json
+```
+
+---
+
+## 🚀 Getting Started
+
+```bash
+# Clone the repo
+git clone https://github.com/your-username/recipex.git
+
+cd recipex
+
+# Install dependencies
+npm install
+
+# Start dev server
+npm run dev
+```
+
+App runs on: `http://localhost:5173`
+
+> No API key needed — TheMealDB is free & open!
+
+---
+
+## 🌐 API Used
+
+**TheMealDB** — [themealdb.com/api.php](https://www.themealdb.com/api.php)
+
+```
+Search:   https://www.themealdb.com/api/json/v1/1/search.php?s={query}
+By ID:    https://www.themealdb.com/api/json/v1/1/lookup.php?i={id}
+Random:   https://www.themealdb.com/api/json/v1/1/random.php
+```
+
+---
+
+## 👨‍💻 Author
+
+**Aditya Prabhat Gupta** — B.Tech CSE  
+Built with ❤️ using React.js
+
+---
+
+⭐ Star this repo if you liked it!
