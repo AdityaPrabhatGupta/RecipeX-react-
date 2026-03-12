@@ -51,7 +51,7 @@ recipex/
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-username/recipex.git
+git clone https://github.com/AdityaPrabhatGupta/recipex.git
 
 cd recipex
 
@@ -61,12 +61,6 @@ npm install
 # Start dev server
 npm run dev
 ```
-
-App runs on: `http://localhost:5173`
-
-> No API key needed — TheMealDB is free & open!
-
----
 
 ## 🌐 API Used
 
